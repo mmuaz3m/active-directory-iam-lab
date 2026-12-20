@@ -1,6 +1,8 @@
 # Active Directory IAM Lab
 
-A hands-on identity and access management (IAM) lab built on Windows Server Active Directory. It models the full identity lifecycle for a small company: building the directory, designing role-based access, onboarding and offboarding staff with PowerShell automation, resolving helpdesk tickets, and reviewing access for drift.
+A hands-on identity and access management (IAM) lab built on Windows Server Active Directory. 
+
+It models the full identity lifecycle for a small company: building the active directory, designing role-based access, onboarding and offboarding staff with PowerShell automation based on department and group membership and reviewing access for drift.
 
 The company in this lab, **Falcon Tiles LLC**, is fictional. All employees, accounts and data are made up for the lab.
 
@@ -9,8 +11,7 @@ The company in this lab, **Falcon Tiles LLC**, is fictional. All employees, acco
 - Build a Windows Server domain from scratch and join a workstation to it
 - Design role-based access control using the AGDLP group model and least privilege
 - Automate the joiner, mover and leaver lifecycle from an HR feed, with an audit trail
-- Practise common helpdesk tickets: account lockouts, password resets and access requests
-- Run an access review that detects drift, then remediate it under tickets
+- Run an access review that detects drift
 - Add single sign-on (SSO) and multi-factor authentication (MFA) for web applications
 
 ## The company
@@ -60,9 +61,14 @@ flowchart LR
 
 - [ ] **Phase 1:** Build the domain controller and join a workstation
 - [ ] **Phase 2:** Build the company structure: OUs, role-based groups, file shares and employees
-- [ ] **Phase 3:** Helpdesk tickets and joiner, mover and leaver automation with an audit log
+- [ ] **Phase 3:** Joiner, mover and leaver automation with an audit log
 - [ ] **Phase 4:** Access review, remediation and a clean re-review
 - [ ] **Phase 5:** Keycloak SSO and MFA for web applications
+
+## Build log
+
+| Phase | Built |
+| --- | --- |
 
 ## Repository structure
 
@@ -78,4 +84,5 @@ active-directory-iam-lab/
 
 ## Tools
 
-Windows Server 2025, Active Directory Domain Services, DNS, PowerShell, NTFS permissions, Windows 11, Oracle VirtualBox, Ubuntu Server, Docker, Keycloak.
+Windows Server 2025, Active Directory Domain Services, DNS, PowerShell, NTFS permissions.
+Windows 11, Oracle VirtualBox, Ubuntu Server, Docker, Keycloak.
