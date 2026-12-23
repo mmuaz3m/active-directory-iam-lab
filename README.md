@@ -59,7 +59,7 @@ flowchart LR
 
 ## Roadmap
 
-- [ ] **Phase 1:** Build the domain controller and join a workstation
+- [x] **Phase 1:** [Build the domain controller and join a workstation](docs/01-build-the-domain.md)
 - [ ] **Phase 2:** Build the company structure: OUs, role-based groups, file shares and employees
 - [ ] **Phase 3:** Joiner, mover and leaver automation with an audit log
 - [ ] **Phase 4:** Access review, remediation and a clean re-review
@@ -67,8 +67,9 @@ flowchart LR
 
 ## Build log
 
-| Phase | Built |
+| Phase | Built Date |
 | --- | --- |
+|1. Built the domain | 9th Oct 2026 |
 
 ## Repository structure
 
